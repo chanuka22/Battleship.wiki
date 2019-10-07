@@ -7,3 +7,6 @@
 Below is an image of the main menu of the battleship game. It is the welcome screen of the game. It displays all the options of the game which a player can play and customize. Player can choose game mode, difficulty level, settings and weapons.
 
 ![](https://www.mobygames.com/images/shots/l/520517-battleship-ipad-screenshot-main-menu-clear-day.jpg)
+
+## How it works
+
