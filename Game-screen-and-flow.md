@@ -1,0 +1,8 @@
+## Main Screen of Battleship
+
+![](https://mir-s3-cdn-cf.behance.net/project_modules/max_1200/ed085a55439023.5984130436dc2.png)
+
+
+## Main Menu
+Below is an image of the main menu of the battleship game. It is the welcome screen of the game. It displays all the options of the game which a player can play and customize.
+![](https://www.mobygames.com/images/shots/l/520517-battleship-ipad-screenshot-main-menu-clear-day.jpg)
