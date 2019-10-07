@@ -1,5 +1,3 @@
-Welcome to battleship Game!
-
 This is the ship game board resemble the other the same. The boats will be set on the board and afterward every player need to hit its rival player's ship.
 ![](http://www.rarityguide.com/museum/thumbs/lrg-544-battleship_board_game_top.JPG)
 
