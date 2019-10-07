@@ -10,4 +10,4 @@ Below is an image of the main menu of the battleship game. It is the welcome scr
 
 ## How it works
 
-The game starts with flashing 
+The game starts with flashing and animated screen and it directs to the main menu.
