@@ -10,6 +10,6 @@ After all the squares of a ship gets shot, that ship is will be sunk. The player
 
 ## Game-play Sounds
 [Gameplay Background Musci](https://www.youtube.com/watch?v=Sv8VCysFVh4)<p>
-[Background Music](https://www.freesoundeffects.com/track/surf-gulls-shiphorn-623/) 
-[Win soundtrack](https://www.freesoundeffects.com/track/fireworks-display-22353/)
-[Loose Soundtrack](https://www.freesoundeffects.com/track/cartoon---trampoline-jump-447550/)
+[Background Music](https://www.freesoundeffects.com/track/surf-gulls-shiphorn-623/)<p>
+[Win soundtrack](https://www.freesoundeffects.com/track/fireworks-display-22353/)<p>
+[Loose Soundtrack](https://www.freesoundeffects.com/track/cartoon---trampoline-jump-447550/)<p>
