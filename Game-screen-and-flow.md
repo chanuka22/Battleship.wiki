@@ -10,3 +10,4 @@ Below is an image of the main menu of the battleship game. It is the welcome scr
 
 ## How it works
 
+The game starts with flashing 
