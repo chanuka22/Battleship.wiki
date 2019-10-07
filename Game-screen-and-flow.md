@@ -14,4 +14,8 @@ The game starts with flashing and animated screen and it directs to the main men
 
 ![](https://www.windowscentral.com/sites/wpcentral.com/files/styles/xlarge/public/postimages/2013/07/Battleship-WP-Game-Setup.jpg?itok=W0oXKbOK)
 
-When player customizes and choose the preferred game mode, he/she is directed the game board which the game will be conducted. While playing, if player loses the game in a certain point, he/she has options to choose. They are exit, return and play again or see credit points. 
+When player customizes and choose the preferred game mode, he/she is directed the game board which the game will be conducted. While playing, if player loses the game in a certain point, he/she has options to choose. They are exit, return and play again or see credit points and high scores. 
+
+![](https://raw.githubusercontent.com/wiki/SolarZephyr/BS/Game_flow.PNG)
+
+
