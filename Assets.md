@@ -9,7 +9,7 @@ This is the ship game board resemble the other the same. The boats will be set o
 After all the squares of a ship gets shot, that ship is will be sunk. The player who set that ship must tell his rival.
 
 ## Game-play Sounds
-[Gameplay Background Musci](https://www.youtube.com/watch?v=Sv8VCysFVh4)
+[Gameplay Background Musci](https://www.youtube.com/watch?v=Sv8VCysFVh4)<p>
 [Background Music](https://www.freesoundeffects.com/track/surf-gulls-shiphorn-623/) 
 [Win soundtrack](https://www.freesoundeffects.com/track/fireworks-display-22353/)
 [Loose Soundtrack](https://www.freesoundeffects.com/track/cartoon---trampoline-jump-447550/)
