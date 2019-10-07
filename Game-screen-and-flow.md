@@ -11,3 +11,7 @@ Below is an image of the main menu of the battleship game. It is the welcome scr
 ## How it works
 
 The game starts with flashing and animated screen and it directs to the main menu. The menu is consisted with Classic, Salvo, Multiplayer options. Also it has settings and help options. Game has implemented by using modern gaming techniques so as to give the players advance user friendly experience.
+
+![](https://www.windowscentral.com/sites/wpcentral.com/files/styles/xlarge/public/postimages/2013/07/Battleship-WP-Game-Setup.jpg?itok=W0oXKbOK)
+
+When player customizes and choose the preferred game mode, he/she is directed the game board which the game  
